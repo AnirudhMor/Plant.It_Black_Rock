@@ -28,9 +28,8 @@
 - 🌐 Deployed and publicly accessible
 
 
-## 👨‍💻 Creators ❤️
+## 👨‍💻 Creators 
 - 🧑‍💻 Anirudh  
-- 👩‍💻 Palkin
 
 ## 🚀 Live Preview
 👉 **Live Site:** [https://plantit-muj-2.vercel.app/](https://plantit-muj-2.vercel.app/)
@@ -38,4 +37,4 @@
 <!-- Optional Screenshot -->
 <!-- ![Website Preview](./preview.png) -->
 
-<p align="center">Made with 💚 for a greener tomorrow 🌍<br/>❤️Anirudh & Palkin❤️</p>
+<p align="center">Made with 💚 for a greener tomorrow 🌍<br/>Anirudh</p>
